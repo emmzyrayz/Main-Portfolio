@@ -9,10 +9,10 @@
 ## Objective
 
 Create two distinct, maintainable deliverables from the old portfolio:
-1. A genuinely reusable, neutral portfolio template based on the existing design, with configurable content and documented usage.
+1. A genuinely reusable, neutral portfolio template with configurable content and documented usage. The old site is an audit/reference starting point, not a grant of redistribution rights; see the Glint provenance gate below.
 2. A new, personalized developer portfolio built **from that template**, grounded in current real projects and contributions, suitable for recruiters, prospective clients and open-source maintainers.
 
-This is a modernization, not a request to invent a different identity or fabricate experience. Preserve the visual character that works in the original, but improve its information architecture, accessibility, maintainability and performance. The owner should be able to reuse the template for another person without editing layout components.
+This is a modernization, not a request to invent a different identity or fabricate experience. Retain useful high-level design principles from the old site while improving information architecture, accessibility, maintainability and performance. For a distributable starter, use an independently designed layout, original code and properly licensed assets unless the exact derivative redistribution grant is verified. The owner should be able to reuse the template for another person without editing layout components.
 
 ## 1. Establish a safe baseline
 
@@ -21,6 +21,13 @@ This is a modernization, not a request to invent a different identity or fabrica
 - The existing short Vercel domain maps to **Main-Portfolio**. The longer domain, `nnamdiemmanueldike.vercel.app`, maps to a different Next.js repo, `emmzyrayz/portfolio-n`. The latter is not the selected live portfolio yet. Do not repoint domains, modify that other repository, or remove a working deployment without approval.
 - Avoid including private project source, real user/student data, credentials, personal addresses/phone numbers, or unpublished documents. Work only with public links and anonymized or synthetic screenshots/fixtures.
 - The source has no detected repository-level license. Before redistributing a template, check original design, fonts, vendor JS/CSS, icons, photos, project screenshots and logos for their actual licenses, attribution and redistribution terms. Do not assume a public repository is open source; preserve required notices, replace unclear assets, and ask before choosing a new license. Never remove credit that a license requires.
+
+### Provenance gate: Glint (verified 2027-01-01)
+
+- The [baseline JavaScript header](https://github.com/emmzyrayz/Main-Portfolio/blob/0887d2e64804e787b2d1fb47c24ebcaddca66697/assets/JavaScript/main.js#L1-L6) identifies Glint. The [publisher's Glint preview](https://preview.colorlib.com/theme/glint/) matches all four legacy sample counters and the demo client carousel. This corroborates why the old placeholder claims must be removed.
+- The exact 2024 download/license or any separate permission has not been recovered. Review the original archive, accompanying license, receipts/permissions and existing notices. The [current Colorlib licensing terms](https://colorlib.com/wp/licence/) permit site use and modification under their terms but restrict distribution of template source, including modified starters; [current StyleShout terms](https://styleshout.com/template-license/) also require consent for redistribution and credit for free project use. These are current terms, not proof of the license that accompanied this copy.
+- **Do not publish, sell, distribute or apply a new open-source license to a derivative Glint template while that grant is unresolved.** A conversion to Next.js or changing colors alone does not settle that question. Review the existing public repository and attribution with the owner; don't change its visibility or delete files without their approval. Do not assume a paid attribution-removal license permits redistribution.
+- If an explicit redistribution grant cannot be established, take the clean path: create a new template with original code and a distinct independently designed layout (using general high-level portfolio patterns, not a Glint port), licensed redistributable assets, and documented provenance; use that clean template for the owner's new portfolio. Private modernization of the legacy site must still respect its actual use/credit terms. No need to pause research, truthful copy or concept previews while verifying rights.
 
 ## 2. Audit: what actually exists
 
@@ -46,12 +53,12 @@ Remove the old client carousel, third-party logo wall, unsupported testimonials 
 
 If the owner's reusable web UI/UX skill is available locally, use its **Upgrade** mode:
 - Read the existing route/section, component, and asset inventory; research relevant portfolio patterns (e.g., Behance, Dribbble, Awwwards) and record source URLs and licensing.
-- Provide three genuinely distinct preview directions that preserve the source's useful structure (e.g., refined editorial, dark technical, restrained minimal). Store preview images and briefs in `.ui-references/options/` plus a manifest. Do not write production UI until the owner chooses and the manifest is locked with visual references in `.ui-references/active/`.
+- Provide three genuinely distinct preview directions that use general portfolio patterns rather than copying the source's layout (e.g., refined editorial, dark technical, restrained minimal). Store preview images and briefs in `.ui-references/options/` plus a manifest. Do not write production UI until the owner chooses and the manifest is locked with visual references in `.ui-references/active/`.
 - The chosen reference, not a generic Tailwind layout, guides typography, hierarchy, spacing, components and motion. Use original layouts and licensed assets rather than copying another site's work.
 - If that skill isn't installed, implement the same research → visual options → approval → implementation → visual QA workflow. No automatic third-party skill installs or paid asset purchases.
 
 ### Design requirements
-- Preserve the original's high-contrast editorial feel, full-width sections, bold typography, restrained brand accent and generous whitespace where appropriate. Improve scanability: shorter hero, prominent proof of work, clean nav, relevant calls to action.
+- Consider high-contrast editorial typography, restrained accent colors and generous whitespace as general design principles; make the reusable template's layout, components and code distinctly original unless redistribution rights are verified. Improve scanability: shorter hero, prominent proof of work, clean nav, relevant calls to action.
 - Prefer a static, accessible, responsive front end; a modern Next.js + TypeScript + Tailwind CSS implementation is reasonable for a new instance if justified, but don't add a framework just for its own sake. Before migration compare the static route and behavior with the proposed architecture, and obtain approval for the direction. No database or authentication required for a simple portfolio. Keep dependencies minimal.
 - One canonical configuration (e.g., `src/data/portfolio.ts` or `config/portfolio.json`) for profile, links, skills, projects, contributions, services, media and site metadata. Document fields and defaults; validate data, hide missing optional sections, and ensure no personal data is hardcoded into reusable components.
 - Generic template defaults should be neutral and clearly marked demo content: e.g., [Your name], example projects, no real contact info or endorsements. A separate owner config provides the real data below. **Do not copy this owner handover, personal config or private screenshots into the distributable template.**
@@ -118,7 +125,7 @@ Contact via email and social links; do not replicate stale personal contact deta
 ## 5. Acceptance checklist before handoff
 
 - [ ] Baseline preserved, working branch scoped, no unintended unrelated file changes.
-- [ ] License and asset attribution documented; uncertain assets replaced before distribution.
+- [ ] Glint redistribution grant verified or independent original template implemented; licenses and asset attribution documented.
 - [ ] Distinct visual options reviewed; chosen references locked before production UI.
 - [ ] Template and personal portfolio separated; neutral template can be customized by configuration alone.
 - [ ] No leaked personal metadata, hidden comments, demo credentials, browser-side secrets, old client logos, testimonials, fake stats, dead placeholder links or unnecessary newsletter.
